@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MiniProyecto</string>
+    <string name="game_title">Juego de colores</string>
+    <string name="game_rules">Reglas:\nEn pantalla aparecerá un color, y se tiene que presionar el botón del color correcto lo más rápido posible. Tienes 30 segundos para lograr el mayor puntaje, y cada respuesta incorrecta te resta dos segundos.</string>
+    <string name="btn_start">Iniciar Juego</string>
+    <string name="btn_restart">Volver a Jugar</string>
+    <string name="score_label">Puntaje: %1$d</string>
+    <string name="final_score_label">Puntaje final: %1$d</string>
+    <string name="high_score_label">Puntaje máximo histórico: %1$d</string>
+    <string name="timer_label">Tiempo: %1$ds</string>
+    <string name="history_title">Historial de intentos</string>
+    <string name="partida_item">Partida #%1$d - Puntaje: %2$d</string>
+</resources>
